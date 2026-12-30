@@ -23,7 +23,7 @@
 
 ---
 
-### Featured work (10 projects)
+### Some featured works
 
 | Project | Role / Scope | Stack | Verified Highlights |
 | :--- | :--- | :--- | :--- |
@@ -32,11 +32,11 @@
 | [**GraphGuard**](https://github.com/harvey105/graphguard-amls-detection) | Data Engineering Lead | `PySpark` `GraphFrames` `Parquet` `PowerShell` | Graph Data Contracts & 2-way ETL across **11.44M** tx (PaySim + IBM AML), restoring **518,581** real accounts (515,088 fragmented entities removed); 0 nulls/dangling edges, **44** unit tests; enabled -48.3% IBM false alerts. |
 | [**Water Demand & 7-Seg OCR**](https://github.com/harvey105/Attention-Water-Demand-Forecasting-and-7Seg-OCR) | Solo Build | `TensorFlow` `Keras` `LSTM` `CNN` `Attention` | Seq2Seq LSTM + Luong Attention (**R2 = NSE = 0.9283**, 46,032 hourly rows) and CNN-LSTM + 4-head MHA OCR (**91.32%** Exact-Match, **98.11%** Char Acc, 100% on digits 0-9). |
 | [**ASL Fingerspelling**](https://github.com/harvey105/asl-fingerspelling-recognition) | Team Project | `PyTorch` `DirectML` `Python` | 3-tier CNN progression across **36,000** images (36 classes) tested on unseen signers (7,200 images): Simple CNN **52.71%** -> Mini-ResNet **82.90%** -> Fine-tuned ResNet-18 **91.86%** Top-1 (**91.10%** Macro F1), **29** tests passed. |
-| [**Tiny Object Detection**](https://github.com/harvey105/small-object-detection) | Evaluation & Viz | `PyTorch` `YOLO` `TIDE` `SAHI` | Micro-scale baseline evaluation (YOLOv8s vs. YOLO26s on AI-TOD-v2), degradation analysis, system/model architecture diagrams, README authorship, and qualitative demo visualizations. |
+| [**Small Object Detection**](https://github.com/harvey105/small-object-detection) | Evaluation & Viz | `PyTorch` `YOLO` `TIDE` `SAHI` | Micro-scale baseline evaluation (YOLOv8s vs. YOLO26s on AI-TOD-v2), degradation analysis, system/model architecture diagrams, README authorship, and qualitative demo visualizations. |
 | [**H&M RecSys & Customer Intel**](https://github.com/miles2542/hm-recommendation-system) | Team Leader | `Polars` `LightGBM` `FP-Growth` `Power BI` | **31.7M** tx, K-Means/RFM (**39%** users -> **85%** revenue), LightGBM LTR (**7.66%** Hit Rate@12), 3-arm RCT simulation (+22.9K annual Normalized Revenue Units), executive Power BI dashboard. |
 | [**Rossmann MLOps Pipeline**](https://github.com/miles2542/rossmann-ops) | K8s & Observability | `Kubernetes` `FastAPI` `MLflow` `DVC` `Prometheus` | **1.01M** tx, KinD multi-node 2-replica FastAPI (zero-downtime), MLflow/DVC (**17.29%** RMSPE), KS-test continuous training & 4-layer Pandera/Pydantic/Z-score defensive API gateway. |
 | [**Saigon TempCast**](https://github.com/harvey105/Saigon-TempCast) | Leader & Architect | `LightGBM` `CatBoost` `Optuna` `ONNX` | 10-year forecasting (**94K** hourly / **3.9K** daily), custom NumPy VIF (-9.5% RMSE), Stacking Ensemble (**0.78°C** RMSE, **R2 = 0.75**), ONNX (>70% lower latency), PSI > 0.20 & KS-test drift monitor. |
-| [**LibSys Library System**](https://github.com/miles2542/library-management-system) | DB & Backend | `MySQL` `FastAPI` `Python` | Normalized MySQL schema with transaction-controlled stored procedures/triggers, indexed reporting views, and parameterized FastAPI backend with connection pooling. |
+| [**News Popularity Analytics**](https://github.com/quanninja1304/news-popularity-analytics) | Team Leader (Lead Dev) | `Python` `XGBoost` `NLP` `KPI Design` | **37.5M** raw records turned into a strategy playbook (Velocity, Stickiness, Market Saturation); proved Red Ocean Paradox (**8x** peak-window engagement), debunked clickbait (**+45%** engagement lift), and built Golden Quadrant playbook validated by XGBoost (**+480%** R² lift). |
 
 ---
 

@@ -8,6 +8,7 @@
 [![Education](https://img.shields.io/badge/NEU-DSEB%20(GPA%203.88%2F4.0)-2E5EAA?style=flat-square)](https://github.com/harvey105)
 [![IELTS](https://img.shields.io/badge/IELTS-7.5-006B68?style=flat-square)](https://github.com/harvey105)
 [![Status](https://img.shields.io/badge/Open%20to-DA%20%2F%20DS%20Internships-1E8449?style=flat-square)](mailto:thaontt.data@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=harvey105&color=2E5EAA&style=flat-square&label=views)
 
 </div>
 
@@ -99,6 +100,10 @@ Not *just* notebooks and dashboards — here's the chaotic side:
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=harvey105&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6EC1E4&icon_color=6EC1E4" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harvey105&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6EC1E4" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=harvey105&theme=tokyonight&hide_border=true&background=0D1117&ring=6EC1E4&fire=6EC1E4&currStreakLabel=6EC1E4" alt="GitHub Streak" />
 </div>
 
 <div align="center">

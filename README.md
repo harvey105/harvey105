@@ -102,22 +102,18 @@ Not *just* notebooks, SQL scripts, and dashboards - here's the chaotic side:
 ### GitHub stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=harvey105&show_icons=true&bg_color=EAF7EE&title_color=14532D&text_color=1F2937&icon_color=16A34A&border_color=86EFAC&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=harvey105&layout=compact&bg_color=EAF7EE&title_color=14532D&text_color=1F2937&border_color=86EFAC&hide_border=false" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=harvey105&show_icons=true&bg_color=EAF7EE&title_color=CA8A04&text_color=1F2937&icon_color=D97706&border_color=86EFAC&hide_border=false" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=harvey105&layout=compact&bg_color=EAF7EE&title_color=CA8A04&text_color=1F2937&border_color=86EFAC&hide_border=false" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=harvey105&background=EAF7EE&border=86EFAC&stroke=BBF7D0&ring=16A34A&fire=EA580C&currStreakNum=14532D&sideNums=14532D&currStreakLabel=15803D&sideLabels=166534&dates=374151" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=harvey105&background=EAF7EE&border=86EFAC&stroke=BBF7D0&ring=16A34A&fire=EA580C&currStreakNum=CA8A04&sideNums=CA8A04&currStreakLabel=15803D&sideLabels=166534&dates=374151" alt="GitHub Streak" />
 </div>
 
 ### Contribution snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harvey105/harvey105/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harvey105/harvey105/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/harvey105/harvey105/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/harvey105/harvey105/output/github-contribution-grid-snake.svg" />
 </div>
 
 <div align="center">
